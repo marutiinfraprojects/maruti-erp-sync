@@ -1,0 +1,12 @@
+{
+  "name": "maruti-erp-sync",
+  "version": "1.0.0",
+  "description": "Cloud sync server for Maruti Infraprojects ERP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
